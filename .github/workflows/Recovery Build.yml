@@ -74,41 +74,12 @@ jobs:
     - name: Install dependencies
       uses: awalsh128/cache-apt-pkgs-action@latest
       with:
-      packages: |
-       build-essential
-       bc
-       bison
-       flex
-       gperf
-       libssl-dev
-       libncurses-dev
-       libelf-dev
-       libxml2-utils
-       xsltproc
-       git
-       curl
-       unzip
-        zip
-       gcc
-       g++
-       gcc-multilib
-       g++-multilib
-       libc6-dev-i386
-       lib32ncurses-dev
-       lib32z-dev
-       lib32readline-dev
-       lib32z1-dev
-       ccache
-       make
-       python3
-       rsync
-       lzop
-       squashfs-tools
-       imagemagick
-       pngcrush
-       liblz4-tool
-       device-tree-compiler
-       execute_install_scripts: false
+        packages: gperf gcc-multilib gcc-10-multilib g++-multilib g++-10-multilib \
+            libc6-dev lib32ncurses-dev x11proto-core-dev libx11-dev tree lib32z-dev libgl1-mesa-dev libxml2-utils \
+            xsltproc bc ccache lib32readline-dev lib32z1-dev liblz4-tool libncurses-dev libsdl1.2-dev \
+            build-essential libgtk-3-dev libglu1-mesa-dev freeglut3-dev git libxml2 lzop pngcrush schedtool squashfs-tools \
+            imagemagick libbz2-dev lzma ncftp qemu-user-static libstdc++-10-dev libncurses6 python3 tar
+        execute_install_scripts: false
 
     - name: Install OpenJDK
       uses: actions/setup-java@v4
