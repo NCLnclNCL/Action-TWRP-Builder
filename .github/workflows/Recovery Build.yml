@@ -14,7 +14,7 @@ on:
       DEVICE_TREE_URL:
         description: 'DEVICE_TREE_URL'
         required: true
-        default: 'https://github.com/ManshuTyagi/device_realme_RMX2175-pbrp'
+        default: 'https://github.com/NCLnclNCL/device_realme_RMX2175-pbrp'
       DEVICE_TREE_BRANCH:
         description: 'DEVICE_TREE_BRANCH'
         required: true
